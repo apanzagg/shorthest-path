@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIB Pathfinder | A* Search</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <header class="sidebar-header">
+                <h1>UNIB Pathfinder</h1>
+                <p>Sistem Penentuan Jalur Terpendek Kampus Menggunakan Algoritma A*</p>
+            </header>
+
+            <section class="control-panel">
+                <div class="form-group">
+                    <label for="start-node">Titik Awal</label>
+                    <select id="start-node">
+                        <option value="">Memuat lokasi...</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="goal-node">Titik Tujuan</label>
+                    <select id="goal-node">
+                        <option value="">Memuat lokasi...</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="constraint">Constraint (Batasan Jalur)</label>
+                    <select id="constraint">
+                        <option value="none">Tidak ada constraint (Default)</option>
+                        <option value="avoid_closed">Hindari jalan ditutup</option>
+                        <option value="pedestrian_only">Hanya jalur pejalan kaki</option>
+                        <option value="avoid_crowded">Hindari jalan ramai</option>
+                    </select>
+                </div>
+
+                <button id="find-path-btn" class="btn-primary">Cari Jalur</button>
+            </section>
+
+            <section id="result-panel" class="result-panel hidden">
+                <h3>Hasil Pencarian</h3>
+                <div id="result-content">
+                    </div>
+            </section>
+            
+            <div id="status-message" class="status-message hidden"></div>
+        </aside>
+
+        <main class="map-container">
+            <div id="map"></div>
+        </main>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    
+    <script src="js/map.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

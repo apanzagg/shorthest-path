@@ -1,0 +1,102 @@
+{
+  "nodes": [
+    {
+      "id": "gerbang_utama",
+      "name": "Gerbang Utama",
+      "lat": -3.7576,
+      "lng": 102.2709,
+      "description": "Pintu masuk utama Universitas Bengkulu"
+    },
+    {
+      "id": "rektorat",
+      "name": "Rektorat",
+      "lat": -3.7594,
+      "lng": 102.2736,
+      "description": "Gedung Rektorat Universitas Bengkulu"
+    },
+    {
+      "id": "perpustakaan",
+      "name": "Perpustakaan Pusat",
+      "lat": -3.7610,
+      "lng": 102.2721,
+      "description": "Perpustakaan Pusat Universitas Bengkulu"
+    },
+    {
+      "id": "fakultas_teknik",
+      "name": "Fakultas Teknik",
+      "lat": -3.7588,
+      "lng": 102.2758,
+      "description": "Fakultas Teknik Universitas Bengkulu"
+    },
+    {
+      "id": "fmipa",
+      "name": "Fakultas MIPA",
+      "lat": -3.7605,
+      "lng": 102.2764,
+      "description": "Fakultas Matematika dan Ilmu Pengetahuan Alam"
+    },
+    {
+      "id": "fakultas_pertanian",
+      "name": "Fakultas Pertanian",
+      "lat": -3.7629,
+      "lng": 102.2758,
+      "description": "Fakultas Pertanian Universitas Bengkulu"
+    },
+    {
+      "id": "fakultas_hukum",
+      "name": "Fakultas Hukum",
+      "lat": -3.7625,
+      "lng": 102.2702,
+      "description": "Fakultas Hukum Universitas Bengkulu"
+    },
+    {
+      "id": "fakultas_ekonomi",
+      "name": "Fakultas Ekonomi",
+      "lat": -3.7605,
+      "lng": 102.2698,
+      "description": "Fakultas Ekonomi dan Bisnis Universitas Bengkulu"
+    },
+    {
+      "id": "gedung_c",
+      "name": "Gedung C (FKIP)",
+      "lat": -3.7618,
+      "lng": 102.2741,
+      "description": "Gedung C Universitas Bengkulu"
+    },
+    {
+      "id": "masjid_kampus",
+      "name": "Masjid Kampus",
+      "lat": -3.7624,
+      "lng": 102.2725,
+      "description": "Masjid Al-Mujahidin Universitas Bengkulu"
+    },
+    {
+      "id": "auditorium",
+      "name": "Auditorium",
+      "lat": -3.7643,
+      "lng": 102.2713,
+      "description": "Auditorium Universitas Bengkulu"
+    }
+  ],
+  "edges": [
+    {"from": "gerbang_utama", "to": "rektorat", "distance": 320, "crowded": true, "pedestrian_only": false, "closed": false},
+    {"from": "gerbang_utama", "to": "fakultas_ekonomi", "distance": 340, "crowded": false, "pedestrian_only": false, "closed": false},
+    {"from": "rektorat", "to": "perpustakaan", "distance": 240, "crowded": false, "pedestrian_only": false, "closed": false},
+    {"from": "rektorat", "to": "fakultas_teknik", "distance": 290, "crowded": true, "pedestrian_only": false, "closed": false},
+    {"from": "rektorat", "to": "gedung_c", "distance": 280, "crowded": false, "pedestrian_only": false, "closed": false},
+    {"from": "perpustakaan", "to": "fakultas_ekonomi", "distance": 260, "crowded": false, "pedestrian_only": true, "closed": false},
+    {"from": "perpustakaan", "to": "masjid_kampus", "distance": 160, "crowded": false, "pedestrian_only": true, "closed": false},
+    {"from": "perpustakaan", "to": "fakultas_hukum", "distance": 270, "crowded": false, "pedestrian_only": false, "closed": false},
+    {"from": "fakultas_teknik", "to": "fmipa", "distance": 190, "crowded": false, "pedestrian_only": false, "closed": false},
+    {"from": "fmipa", "to": "fakultas_pertanian", "distance": 280, "crowded": false, "pedestrian_only": false, "closed": false},
+    {"from": "fakultas_teknik", "to": "gedung_c", "distance": 330, "crowded": true, "pedestrian_only": false, "closed": false},
+    {"from": "fakultas_pertanian", "to": "gedung_c", "distance": 240, "crowded": false, "pedestrian_only": false, "closed": true},
+    {"from": "fakultas_pertanian", "to": "masjid_kampus", "distance": 350, "crowded": false, "pedestrian_only": false, "closed": false},
+    {"from": "fakultas_hukum", "to": "fakultas_ekonomi", "distance": 220, "crowded": false, "pedestrian_only": false, "closed": false},
+    {"from": "fakultas_hukum", "to": "masjid_kampus", "distance": 260, "crowded": false, "pedestrian_only": false, "closed": false},
+    {"from": "fakultas_hukum", "to": "auditorium", "distance": 240, "crowded": false, "pedestrian_only": false, "closed": false},
+    {"from": "fakultas_ekonomi", "to": "rektorat", "distance": 430, "crowded": true, "pedestrian_only": false, "closed": false},
+    {"from": "gedung_c", "to": "masjid_kampus", "distance": 180, "crowded": false, "pedestrian_only": true, "closed": false},
+    {"from": "masjid_kampus", "to": "auditorium", "distance": 250, "crowded": false, "pedestrian_only": false, "closed": false}
+  ]
+}
